@@ -1,4 +1,4 @@
-// 1 (Merigold the Fearless - Triss Merigold's alternative outfit: Merigold the Fearless)
+// 3 (Merigold the Fearless - Triss Merigold's alternative outfit: Merigold the Fearless)
 
 new entry "CONT_TrissDLC"
 type "Object"

@@ -1,4 +1,4 @@
-// 2 (Fourteenth of the Hill - Triss Merigold's outfit: Fourteenth of the Hill)
+// 4 (Fourteenth of the Hill - Triss Merigold's outfit: Fourteenth of the Hill)
 
 new entry "CONT_TrissMerigold"
 type "Object"
